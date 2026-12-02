@@ -59,6 +59,8 @@ function writeRedirect(humanPath, literalPath, title, targetUrl) {
   writeFile(`${humanPath}/index.html`, html);
   if (ARK_NAAN) {
     writeFile(`${literalPath}/index.html`, html);
+    // arks.org passes the name on with its hyphens, so serve that form too
+    writeFile(`ark:${ARK_NAAN}/${humanPath.slice(4)}/index.html`, html);
   }
 }
 
