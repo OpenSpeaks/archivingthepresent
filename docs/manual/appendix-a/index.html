@@ -45,74 +45,218 @@
       <p class="by">OpenSpeaks</p>
       <p class="ark-permalink">ARK <code>https://n2t.net/ark:86534/atp-a-000001</code> <button type="button" class="copy-id copy-icon-btn" data-copy="https://n2t.net/ark:86534/atp-a-000001" aria-label="Copy ARK permalink"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button></p>
 
-      <p class="first-para">This guide is for writing down spoken words in language documentation: as captions on screen, as subtitles in another language, or as a full written transcript. Captioning writes what is said, and important non-speech sounds, as on-screen text in the language actually spoken, mainly for deaf and hard-of-hearing viewers. Subtitling translates those captions into a different language. Transcribing writes the spoken words down as a plain document, without time codes.</p>
+      <p class="lang-note">Version 2, December 2026. <a href="/manual/appendix-a/v1/">Version 1</a> is the text printed in the manual.</p>
+
+      <p class="first-para">This guide is for writing down spoken words in language documentation. It covers three kinds of text: captions, subtitles and transcripts.</p>
 
       <div class="appendix-excerpt">
+        <ul>
+          <li><strong>Captions</strong> show what is said, and important sounds, in the language spoken. They are mainly for deaf and hard-of-hearing viewers.</li>
+          <li><strong>Subtitles</strong> translate the captions into another language.</li>
+          <li><strong>Transcripts</strong> write the spoken words down as a plain document, without time codes.</li>
+        </ul>
+        <p>The rules in this guide work in every script, including scripts that have no capital letters. Labels go in square brackets and are written in the language and script of the subtitle.</p>
+
         <h4 id="a-1-captioning">A.1 Captioning</h4>
-        <p>Captioning helps people who are deaf or hard of hearing read what they cannot hear. It only works for languages that have a script, and for viewers who can read that script. If a language has no script of its own, you can still caption it using the script of a neighbouring language taught locally in school.</p>
-        <p><strong>Accuracy.</strong> Write what you hear: captions should match the spoken words exactly, including slang and informal language, if that is how the speaker actually talks. If a speaker uses words from a different language, set those words in <em>italics</em>.</p>
-        <p><strong>Timing and format.</strong> Keep each line to around 30&ndash;35 characters so it stays easy to read; break a long sentence across two lines, or into two or three meaningful parts, rather than cramming it onto one line. "We are keeping the crops in a closed bin in winter," for example, reads better split as "We are keeping the crops" and "in a closed bin in winter." Never show more than two lines of text on screen at once. Time each caption to appear when the speaker begins and disappear when they stop, and keep it on screen long enough to read comfortably, between three and seven seconds. Where a sentence is long, break it where the speaker naturally pauses, never in the middle of a phrase.</p>
-        <p><strong>Giving background.</strong> Use brackets for sounds that matter to the story, for example, <code>(DRUMMING)</code> or <code>(LAUGHING)</code>. When more than one person is speaking, name the speaker at the start of their line; if a full name is long, shorten it to a first name plus a surname initial, "Surendra S.P." rather than "Surendra Singh Pangtey," and note the full name separately in the recording's description text.</p>
+        <p>Captions help people who are deaf or hard of hearing read what they cannot hear. Captions need a script that viewers can read. If a language has no script of its own, use the script of a neighbouring language taught in local schools.</p>
+        <p><strong>Accuracy.</strong> Write exactly what you hear. Keep slang, informal speech, fillers and hesitations, such as "Hmm&hellip;" or ", right?". Do not shorten, tidy or leave out anything that is said. Write dialect forms as spoken, and never change them to the standard language. For example, keep Awadhi <span lang="awa">का</span> (what) instead of writing Hindi <span lang="hi">क्या</span>. Mark words from another language as shown under "Code-switching" in A.2.</p>
+        <p><strong>Lines and timing.</strong> Keep each caption to two lines at most. Each line has 37 characters or fewer, and the whole caption has 45 or fewer, counting spaces. In vertical phone video, keep each line to 25 characters or fewer.</p>
+        <p>Show each caption from when the speaker starts to when they stop. Keep it on screen for 3 to 7 seconds. If a speaker is very fast, a caption can be shorter, but keep the phrase whole and in time with the speech.</p>
+        <p><strong>Breaking sentences.</strong> Break a long sentence into two or three meaningful parts. Break where the speaker pauses, or at the end of a clause. Never split a phrase, a name or a term, and never split a verb from its object.</p>
+        <p>"We are keeping the crops in a closed bin in winter" reads better as two captions:</p>
+        <pre class="srt-example">We are keeping the crops</pre>
+        <pre class="srt-example">in a closed bin in winter.</pre>
+        <p>A full stop only ends a caption. Do not put the end of one sentence and the start of the next in the same caption.</p>
+        <p><strong>Counting letters.</strong> All limits count letters as you see them. A conjunct such as <span lang="or">ପ୍ର</span> counts as one letter, not three. Many tools count Unicode code points instead, so Odia, Devanagari and other Indic text looks twice as long as it is. Subtitler counts visible letters. Ranjith Sajeev, lead developer of Subtitler, first raised this problem.</p>
+        <p><strong>Sounds.</strong> Describe sounds that matter to the story, in square brackets: <code>[drums beating]</code>, <code>[laughing]</code>. Write the label in the caption's own language and script. In Latin script, use lowercase.</p>
+        <p><strong>Long names.</strong> If a speaker's full name is long, shorten it to a first name and a surname initial, such as "First1 L.". Give the full name in the recording's description.</p>
 
         <h4 id="a-2-subtitling">A.2 Subtitling</h4>
-        <p>This subtitle convention is based on the BBC Subtitle Guidelines (Version 1.2.5, March 2026), itself based on the EBU-TT-D standard. It covers multilingual interviews, where an interviewer and interviewee speak different languages or switch between languages within the same recording.</p>
-        <p><strong>File format.</strong> Use the SRT (.srt) or VTT format for subtitles. Wikimedia Commons uses TimedText, which is close enough to SRT that you can open your SRT file in a plain text editor and copy its contents straight into TimedText. Each subtitle block needs a sequential index number, a timecode in the format <code>HH:MM:SS,mmm --&gt; HH:MM:SS,mmm</code>, one or two lines of subtitle text, and a blank line separating it from the next block:</p>
+        <p>This convention adapts the BBC Subtitle Guidelines (version 1.2.5, March 2026) for SRT and VTT files. The BBC delivers its own subtitles in the EBU-TT-D format (EBU Tech 3380). We do not use that format. The convention covers multilingual interviews, where people speak different languages or switch between them.</p>
+        <p>All rules in A.1 also apply to subtitles.</p>
+
+        <h5 id="file-format">File format</h5>
+        <p>Use SRT (.srt) or VTT files. Wikimedia Commons uses TimedText, which is close to SRT. You can copy an SRT file from a text editor straight into TimedText.</p>
+        <p>Each subtitle block has four parts:</p>
+        <ol>
+          <li>A number, counting up from 1.</li>
+          <li>A time code: <code>HH:MM:SS,mmm --&gt; HH:MM:SS,mmm</code>.</li>
+          <li>One or two lines of text.</li>
+          <li>A blank line before the next block.</li>
+        </ol>
         <pre class="srt-example">1
-00:00:01,292 --&gt; 00:00:02,001
+00:00:01,292 --&gt; 00:00:04,400
 Your name?
 
 2
-00:00:02,210 --&gt; 00:00:03,086
-Sukra Dhangdamajhi</pre>
-        <p><strong>Language layers.</strong> Subtitle each recording in at least two layers: the source language, the primary language spoken, transcribed as closely as possible, including code-switches (see "Code-switching" below); and a translation language, a more widely spoken language the source subtitles are translated into. Keep each layer as its own SRT file, named <code>LanguageCode-RecordingID-LayerLanguageCode.srt</code> &mdash; for example, <code>Bfw-Munaremo-SukraDhangdamajhi.or.srt</code> for the Odia (or) layer of a Bonda (Bfw) recording. Use the ISO 639 code for languages that have one; for languages without an assigned code, use the Glottolog code or the language's full name. Dialects are not usually captured separately in subtitles.</p>
-        <p><strong>Identifying speakers.</strong> The first time each speaker appears in a subtitle block, name them in full, on a separate line above their speech, followed by a colon and a line break. After that, only repeat their name when the speaker changes, or after a gap of 30 seconds or more:</p>
-        <pre class="srt-example">1
-00:00:01,292 --&gt; 00:00:02,001
-GOBARDHAN PANDA:
-Your name?
+00:00:04,500 --&gt; 00:00:07,600
+First1 Last1.</pre>
 
-2
-00:00:02,210 --&gt; 00:00:03,086
-SUKRA DHANGDAMAJHI:
-Sukra Dhangdamajhi</pre>
-        <p><strong>Off-screen speakers.</strong> When you can hear a speaker but they are not visible on screen, put a single quote before and after their speech, for example, <code>'What all do you do?'</code>. If the off-screen speech runs across several lines, keep one quote at the very start and one at the very end.</p>
-        <p><strong>Inaudible speech.</strong> When speech cannot be heard, explain why, in capital letters if you are writing in Latin script: <code>POURS WATER INTO GLASS. INAUDIBLE SPEECH.</code></p>
-        <p><strong>Whispering.</strong> Label whispered speech the first time it occurs, <code>WHISPERS: I knew it.</code> and drop the label afterwards if the whispering continues. For a long whispered subtitle, put brackets around the whole line instead: <code>(We often pickled raw mangoes in summer and ate throughout the year.)</code></p>
-        <p><strong>Code-switching.</strong> Code-switching is when a speaker shifts from one language to another within the same speech, whether mid-sentence or across part of a recording; it is common wherever interviewers and interviewees share a language other than the one being documented. Name the language in capital letters where the switch happens:</p>
-        <pre class="srt-example">IN NEPALI: Our worship rituals are known to the elders.</pre>
-        <p>For a switch mid-line, mark it inline in angle brackets at the point it happens:</p>
-        <pre class="srt-example">We speak Raji, {NEPALI}, during our worship rituals</pre>
-        <p>Use a line break once the speaker returns to the primary language. Name the speaker, the first time they appear, alongside the language tag if an off-screen speaker code-switches:</p>
-        <pre class="srt-example">UDAY AALEY: And in which places {NEPALI} do you use the Raji language?</pre>
-        <p>Only mark a genuine language switch this way, not a single loanword, a place or a person's name.</p>
-        <p><strong>Hesitations, fillers, and overlapping speech.</strong> Keep meaningful hesitations, such as "Hmm..." or "Okay...", but do not transcribe every filler if one recurs often. Too many on-screen makes a subtitle unreadable.</p>
-        <p><strong>Indigenous and community-specific terms.</strong> Where a term has no real translation into another language, keep the original word, and set it in capital letters to mark it apart from the rest of the subtitle: <code>I am the DISARI of this village.</code></p>
-        <p><strong>Line length and reading speed.</strong> Recommended:</p>
+        <h5 id="language-layers">Language layers</h5>
+        <p>Subtitle each recording in at least two layers:</p>
         <ul>
-          <li>Maximum two lines per subtitle.</li>
-          <li>Maximum 42 characters per line, including spaces.</li>
-          <li>Minimum display duration: one second.</li>
-          <li>Target reading speed: 160&ndash;180 words per minute for a general audience; allow more time for recordings with technical, cultural, or Indigenous vocabulary.</li>
+          <li><strong>Source language:</strong> the main language spoken, written as closely as possible, with code-switches marked.</li>
+          <li><strong>Translation language:</strong> a more widely spoken language that the source subtitles are translated into.</li>
         </ul>
-        <p>Break lines at a natural pause, especially where a sentence must split mid-way &mdash; for example, "We built this small house" and "to keep our domestic animals."</p>
-        <p><strong>Metadata for each subtitle file.</strong> Recording this alongside each SRT file makes the collection usable later. For Wikimedia Commons, add it to the file's own information page. Keep:</p>
+        <p>Keep each layer in its own file, named <code>LanguageCode-RecordingID-LayerLanguageCode.srt</code>. For example, <code>Bfw-Recording01-First1Last1.or.srt</code> is the Odia (or) layer of a Bonda (Bfw) recording. Use the ISO 639 code where a language has one. Otherwise, use the Glottolog code or the full name of the language. Dialects are not usually given their own layer.</p>
+
+        <h5 id="naming-speakers">Naming speakers</h5>
+        <p>We name speakers instead of giving each one a colour, as the BBC does. SRT files cannot carry colour reliably, and Commons does not show it. Names also tell future users of the archive who said what.</p>
+        <p>The first time a person speaks, write their full name and a colon on a line of its own, above their words. Capital letters are optional, and only in Latin script.</p>
+        <pre class="srt-example">1
+00:00:01,292 --&gt; 00:00:04,400
+FIRST1 LAST1:
+Your name?
+
+2
+00:00:04,500 --&gt; 00:00:07,600
+FIRST2 LAST2:
+First2 Last2.</pre>
+        <p><strong>Two people.</strong> In a conversation between two people, name each person once only. After that, quotes show who is speaking (see "Off-screen speakers").</p>
+        <p><strong>Three or more people.</strong> Name the speaker again each time the speaker changes. Also name them again after a gap of 30 seconds or more.</p>
+        <p><strong>Unknown speakers.</strong> If you do not know a speaker's name, do not guess their gender. Use a number in order of appearance, such as <code>[speaker 1]</code>, or a role, such as <code>[interviewer]</code>. Note the missing name in the file's metadata, so it can be added later.</p>
+
+        <h5 id="off-screen-speakers">Off-screen speakers</h5>
+        <p>When you can hear a speaker but cannot see them, put their words in single quotes. Open a quote at the start of each of their subtitles. Close it only when they stop speaking.</p>
+        <pre class="srt-example">FIRST1 LAST1:
+We sow millet after the first rain.
+
+FIRST2 LAST2:
+'Who taught you this?'
+
+My grandmother did.
+
+'Did she sing
+'while sowing?'</pre>
+        <p>In this example, the quotes show that First2 Last2 is off screen. Lines without quotes are First1 Last1, who is on screen. Neither name is repeated.</p>
+
+        <h5 id="two-speakers-in-one-subtitle">Two speakers in one subtitle</h5>
+        <p>Give each speaker their own subtitle. Put two speakers in one subtitle only when a turn is too short to read alone, or when they talk over each other. Then start each line with a hyphen and no space. Give one speaker per line, and make each line a complete sentence.</p>
+        <pre class="srt-example">-Every year?
+-Not every year.</pre>
+
+        <h5 id="speaking-at-the-same-time">Speaking at the same time</h5>
         <ul>
-          <li><strong>Primary language</strong>: the language spoken, with its ISO code.</li>
-          <li><strong>Subtitle language</strong>: the language of this particular SRT file.</li>
-          <li><strong>Speaker(s) and interviewer(s)</strong>: full names, where possible.</li>
-          <li><strong>Subtitler(s)</strong>: full names and method, for example, "transcribed from Bonda by X; translated to Odia by Y; English translation and Odia editing by Z."</li>
-          <li>Code-switch language(s), if any, with their codes.</li>
-          <li><strong>Notes</strong>: anything else worth recording, including any departure from this convention.</li>
+          <li>Two people say the same words: <code>[both]</code>, or their names.</li>
+          <li>Three or more people say the same words: <code>[all]</code>.</li>
+          <li>People say different things at once: <code>[together]</code>, then one hyphen line for each person.</li>
+          <li>Nothing can be made out: <code>[overlapping speech]</code>.</li>
+        </ul>
+        <pre class="srt-example">[together]
+-It was in Chaitra.
+-No, later.</pre>
+
+        <h5 id="inaudible-speech">Inaudible speech</h5>
+        <p>When speech cannot be heard, say why, in square brackets: <code>[water poured into glass drowns speech]</code>, <code>[train drowns speech]</code>.</p>
+
+        <h5 id="whispering">Whispering</h5>
+        <p>Label whispered speech the first time it happens: <code>[whispers] I knew it.</code> Leave the label out if the whispering goes on. For a single long whispered subtitle, put round brackets around the whole line instead:</p>
+        <pre class="srt-example">(We often pickled raw mangoes in summer
+and ate them through the year.)</pre>
+        <p>Round brackets are used only for whispers and asides.</p>
+
+        <h5 id="pauses">Pauses, unfinished sentences and self-corrections</h5>
+        <p>Use an ellipsis (&hellip;) for a pause, or for a sentence that trails off. The ellipsis is one character, so it takes one letter of the 45 instead of three. Subtitler can change three full stops into it. If the sentence goes on in the next subtitle after a gap, start that subtitle with two dots.</p>
+        <pre class="srt-example">I think&hellip;
+we should wait.</pre>
+        <pre class="srt-example">We planted it&hellip;</pre>
+        <pre class="srt-example">..after the rain.</pre>
+        <p>When speakers stop and correct themselves, keep both the first word and the correction. Put an ellipsis at the break, with no space after it:</p>
+        <pre class="srt-example">I wanted to fish&hellip;eat fish.</pre>
+        <p>Use a hyphen only for a stammer, such as <code>g-g-going</code>.</p>
+
+        <h5 id="code-switching">Code-switching</h5>
+        <p>Code-switching is when a speaker moves from one language to another in the same speech. It is common when interviewers and interviewees share a language other than the one being documented.</p>
+        <p>When a whole line is in another language, name the language in square brackets at the start:</p>
+        <pre class="srt-example">[in Nepali] Our worship rituals are known to the elders.</pre>
+        <p>For a switch inside a line, put the switched words in italics. The first time a speaker switches to a language, name it in square brackets before the words. After that, italics are enough, until the speaker switches to a different language:</p>
+        <pre class="srt-example">We speak Raji, [in Nepali] &lt;i&gt;during our worship rituals&lt;/i&gt;.
+In the fields we sing &lt;i&gt;for the rain&lt;/i&gt;.</pre>
+        <p>In SRT and VTT files, italics are written as <code>&lt;i&gt;</code> before the words and <code>&lt;/i&gt;</code> after them. The tags do not count toward the 45 letters. Subtitler adds them for you, and changes them to the Commons form when you upload to Wikimedia Commons.</p>
+        <p>If an off-screen speaker code-switches the first time they speak, give their name and the language tag together:</p>
+        <pre class="srt-example">FIRST1 LAST1:
+'And in which places [in Nepali] &lt;i&gt;do you use&lt;/i&gt; Raji?'</pre>
+        <p>Some scripts have no italic letters, so players slant the letters instead. The text stays readable.</p>
+        <p>Mark only a real change of language. A single loanword, a place or a person's name is not a code-switch.</p>
+
+        <h5 id="quoting-someone-else">Quoting someone else</h5>
+        <p>When a speaker repeats what someone else said, put those words in double quotes. Start the quote with a capital letter:</p>
+        <pre class="srt-example">My grandmother told us, "Sow after the first rain."</pre>
+        <p>If the speaker is off screen, the single quotes stay on the outside:</p>
+        <pre class="srt-example">'My grandmother told us, "Sow after the first rain."'</pre>
+        <p>If the quote runs across more than one subtitle, open a double quote at the start of each subtitle. Close it only where the quote ends.</p>
+        <p>When the quote is a full sentence, the full stop goes inside the closing quote.</p>
+
+        <h5 id="a-word-the-speaker-names">A word the speaker names</h5>
+        <p>When a speaker names something, put the name in double quotes, only where it is named:</p>
+        <pre class="srt-example">We call the village healer "disari".</pre>
+        <pre class="srt-example">'We call that lever "brake".'</pre>
+        <p>The full stop goes outside the closing quote. In the translation layer, translate the familiar word and keep the named word as spoken, in quotes. Add the named word to the file's glossary.</p>
+        <p>Do not mark a word that is only stressed. Quotes are used only for words that are quoted or named.</p>
+
+        <h5 id="indigenous-terms">Indigenous and community-specific terms</h5>
+        <p>Some terms have no real translation, such as disari. In the source layer, write the term as spoken, with no mark. It is part of the speaker's own language.</p>
+        <p>In the translation layer, keep the original word. Explain it briefly the first time it appears:</p>
+        <pre class="srt-example">I am the disari, the village healer,
+of this village.</pre>
+        <p>After that, use the word on its own. List every such term in the file's glossary, with its meaning. Note in the metadata that the explanation was added by the translator.</p>
+
+        <h5 id="metadata">Metadata for each subtitle file</h5>
+        <p>Keep this information with each subtitle file. On Wikimedia Commons, add it to the file's own information page.</p>
+        <ul>
+          <li><strong>Main language:</strong> the language spoken, with its ISO code.</li>
+          <li><strong>Subtitle language:</strong> the language of this file.</li>
+          <li><strong>Speakers and interviewers:</strong> full names, where possible. Note any speaker whose name is not yet known.</li>
+          <li><strong>Subtitlers:</strong> full names and what each person did. For example: "transcribed from Bonda by First1 Last1; translated to Odia by First2 Last2; English translation and Odia editing by First3 Last3".</li>
+          <li><strong>Code-switch languages:</strong> with their codes, if there are any.</li>
+          <li><strong>Glossary:</strong> each Indigenous or community-specific term, with its meaning.</li>
+          <li><strong>Notes:</strong> anything else, including any change from this guide.</li>
+        </ul>
+
+        <h4 id="a-3-transcribing">A.3 Transcribing</h4>
+        <p>A transcript writes the spoken words as a plain document, without subtitle time codes.</p>
+        <ul>
+          <li>Follow the accuracy rules in A.1. Write exactly what is said.</li>
+          <li>Start each turn on a new line with the speaker's name and a colon.</li>
+          <li>Add a time stamp, such as <code>[00:04:30]</code>, at each change of speaker, or every few minutes in a long turn.</li>
+          <li>Use the same labels as subtitles for sounds, inaudible speech, whispers and code-switches.</li>
+          <li>Keep the same metadata as for subtitle files.</li>
+        </ul>
+        <pre class="srt-example">[00:00:01] FIRST1 LAST1: Your name?
+[00:00:04] FIRST2 LAST2: First2 Last2.</pre>
+
+        <h4 id="sources">Sources</h4>
+        <p>Checked on 23 October 2026.</p>
+        <ul>
+          <li>BBC. <a href="https://www.bbc.co.uk/accessibility/forproducts/guides/subtitles/">Subtitle Guidelines</a>, version 1.2.5. March 2026.</li>
+          <li>European Broadcasting Union. <a href="https://tech.ebu.ch/publications/tech3380">EBU-TT-D Subtitling Distribution Format</a> (EBU Tech 3380), version 1.0.1. May 2018.</li>
+          <li>Netflix. <a href="https://partnerhelp.netflixstudios.com/hc/en-us/articles/215758617-Timed-Text-Style-Guide-General-Requirements">Timed Text Style Guide: General Requirements</a>.</li>
+          <li>Netflix. <a href="https://partnerhelp.netflixstudios.com/hc/en-us/articles/217350977-English-USA-Timed-Text-Style-Guide">English (USA) Timed Text Style Guide</a>.</li>
+          <li>Netflix. <a href="https://partnerhelp.netflixstudios.com/hc/en-us/articles/115003196707">Hindi Timed Text Style Guide</a>.</li>
+          <li>Netflix. <a href="https://partnerhelp.netflixstudios.com/hc/en-us/articles/4481912003987-Tamil-Timed-Text-Style-Guide">Tamil Timed Text Style Guide</a>.</li>
+          <li>Described and Captioned Media Program. <a href="https://dcmp.org/learn/captioningkey">DCMP Captioning Key</a>.</li>
+        </ul>
+
+        <h4 id="changes-in-version-2">Changes in version 2</h4>
+        <ul>
+          <li>Character limits, timing and reading speed are the same in A.1 and A.2.</li>
+          <li>Limits count visible letters, not code points.</li>
+          <li>Subtitles stay strictly verbatim, and dialect forms are kept as spoken.</li>
+          <li>Labels go in square brackets, so they work in scripts with no capital letters.</li>
+          <li>New rules for two-person conversations, unknown speakers, overlapping speech, pauses, self-corrections, quoting someone else, and words a speaker names.</li>
+          <li>Indigenous terms are explained in the translation layer instead of being set in capitals.</li>
+          <li>New section A.3 Transcribing, and a Sources section.</li>
+          <li>Examples use placeholder names.</li>
         </ul>
       </div>
 
       <div class="cta-row">
-        <a class="cta-btn primary" href="/assets/Archiving-the-Present.pdf">Read this appendix in the full manual (PDF)</a>
+        <a class="cta-btn primary" href="/assets/Archiving-the-Present.pdf">Read version 1 in the full manual (PDF)</a>
       </div>
 
       <p class="lang-note">Available in: English</p>
 
-      <section class="citation-block" data-citation="{&quot;apa&quot;:&quot;OpenSpeaks (2026). Text Style Guide (Appendix A of Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges, ISBN 978-81-982289-2-5). OpenSpeaks. https://archivingthepresent.cc/manual/appendix-a/&quot;,&quot;chicago&quot;:&quot;OpenSpeaks. \&quot;Text Style Guide.\&quot; Appendix A in Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges (ISBN 978-81-982289-2-5). OpenSpeaks, 2026. Accessed __ACCESSED__. https://archivingthepresent.cc/manual/appendix-a/.&quot;,&quot;mla&quot;:&quot;OpenSpeaks. \&quot;Text Style Guide.\&quot; Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges, appendix A, OpenSpeaks, 2026, ISBN 978-81-982289-2-5, https://archivingthepresent.cc/manual/appendix-a/. Accessed __ACCESSED__.&quot;,&quot;vancouver&quot;:&quot;OpenSpeaks. Text Style Guide. In: Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges. Appendix A. OpenSpeaks; 2026. ISBN 978-81-982289-2-5 [cited __ACCESSED__]. Available from: https://archivingthepresent.cc/manual/appendix-a/&quot;,&quot;bibtex&quot;:&quot;@incollection{atp-a-000001,\n  author    = {OpenSpeaks},\n  title     = {Text Style Guide},\n  booktitle = {Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges},\n  chapter   = {Appendix A},\n  publisher = {OpenSpeaks},\n  year      = {2026},\n  isbn      = {978-81-982289-2-5},\n  url       = {https://archivingthepresent.cc/manual/appendix-a/},\n  urldate   = {__ACCESSED__},\n  note      = {ARK: https://n2t.net/ark:86534/atp-a-000001}\n}&quot;}" data-id="atp-a-000001">
+      <section class="citation-block" data-citation="{&quot;apa&quot;:&quot;OpenSpeaks (2026). Text Style Guide, version 2 (Appendix A of Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges, ISBN 978-81-982289-2-5). OpenSpeaks. https://archivingthepresent.cc/manual/appendix-a/&quot;,&quot;chicago&quot;:&quot;OpenSpeaks. \&quot;Text Style Guide, version 2.\&quot; Appendix A in Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges (ISBN 978-81-982289-2-5). OpenSpeaks, 2026. Accessed __ACCESSED__. https://archivingthepresent.cc/manual/appendix-a/.&quot;,&quot;mla&quot;:&quot;OpenSpeaks. \&quot;Text Style Guide, version 2.\&quot; Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges, appendix A, OpenSpeaks, 2026, ISBN 978-81-982289-2-5, https://archivingthepresent.cc/manual/appendix-a/. Accessed __ACCESSED__.&quot;,&quot;vancouver&quot;:&quot;OpenSpeaks. Text Style Guide, version 2. In: Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges. Appendix A. OpenSpeaks; 2026. ISBN 978-81-982289-2-5 [cited __ACCESSED__]. Available from: https://archivingthepresent.cc/manual/appendix-a/&quot;,&quot;bibtex&quot;:&quot;@incollection{atp-a-000001,\n  author    = {OpenSpeaks},\n  title     = {Text Style Guide, version 2},\n  booktitle = {Archiving the Present: A Community Guide to Archiving Languages, Memories, and Knowledges},\n  chapter   = {Appendix A},\n  publisher = {OpenSpeaks},\n  year      = {2026},\n  isbn      = {978-81-982289-2-5},\n  url       = {https://archivingthepresent.cc/manual/appendix-a/},\n  urldate   = {__ACCESSED__},\n  note      = {ARK: https://n2t.net/ark:86534/atp-a-000001}\n}&quot;}" data-id="atp-a-000001">
 <h2 class="citation-heading">Cite this appendix</h2>
 <div class="citation-controls">
 <label class="visually-hidden" for="citation-style-atp-a-000001">Citation format</label>

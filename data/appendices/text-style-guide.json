@@ -16,8 +16,11 @@
       }
     }
   },
+  "versions": {
+    "v1": "https://archivingthepresent.cc/manual/appendix-a/v1/"
+  },
   "record_status": "active",
   "superseded_by": null,
   "created_at": "2026-09-14",
-  "updated_at": "2026-09-14"
+  "updated_at": "2026-12-02"
 }

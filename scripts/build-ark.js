@@ -8,6 +8,7 @@
 //   ark:NAAN/module-01/hi        -> Hindi text (variants.hi.target)
 //   ark:NAAN/module-01/en/pdf    -> English PDF (variants.en.formats.pdf)
 //   ark:NAAN/module-01/en/audio  -> English audio (variants.en.formats.audio)
+//   ark:NAAN/appendix-01/v1      -> an earlier version (versions.v1)
 // A qualifier with no target is skipped, not redirected to nothing. Fill in
 // the JSON record and rerun; existing identifiers keep resolving.
 //
@@ -136,6 +137,17 @@ function build() {
           skipped++;
         }
       }
+    }
+
+    // earlier versions of a record, e.g. ark:NAAN/atpa000001/v1
+    for (const [version, target] of Object.entries(record.versions ?? {})) {
+      writeRedirect(
+        `ark/${record.id}/${version}`,
+        `ark:${ARK_NAAN}/${content}/${version}`,
+        `${title} (${version})`,
+        target
+      );
+      written++;
     }
   }
 
