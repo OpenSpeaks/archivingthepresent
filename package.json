@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "mint": "node scripts/mint-id.js",
-    "build:ark": "node scripts/build-ark.js"
+    "build:ark": "node scripts/build-ark.js",
+    "build:events": "node scripts/build-events.js"
   }
 }

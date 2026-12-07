@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Summer School 2027",
+    "url": "/events/summer-school-2027/",
+    "start": "2027-04",
+    "end": "2027-05",
+    "when": "Between the end of April and mid-May 2027, Bengaluru. <a href=\"/events/summer-school-2027/apply/\">Applications open</a> until 18 December 2026.",
+    "short": "About seven days of in-person training in audio and video documentation and archiving of endangered languages.",
+    "summary": "About seven days of in-person training in audio and video documentation and archiving of endangered languages, with resource persons from language communities, Endangered Languages Archive (ELAR), People's Archive of Rural India (PARI), OpenSpeaks and other collaborators."
+  },
+  {
+    "title": "Halang",
+    "url": "/events/halang/",
+    "start": "2026-12-20",
+    "end": "2026-12-20",
+    "when": "20 December 2026, Kolkata",
+    "summary": "The first community gathering of Halang, an open-source text and speech recognition initiative led by the Ho and Santal communities, with fellows Ganesh Birua and Prasanta Hembram."
+  },
+  {
+    "title": "Archiving the Present workshop, Kochi",
+    "start": "2026-09-03",
+    "end": "2026-09-03",
+    "when": "3 September 2026, Kochi",
+    "summary": "The in-person launch of Archiving the Present, alongside WikiConference India. 34 people took part, including 19 community documenters and archivists who between them record and keep 27 languages and varieties."
+  },
+  {
+    "title": "Community Language Documentation and Archiving workshop series",
+    "url": "/events/workshop-series-2026/",
+    "start": "2026-05-18",
+    "end": "2026-08",
+    "when": "May to August 2026, online",
+    "summary": "A three-month online workshop series with 20 resource persons from seven countries. It grew into the <a href=\"/manual/\"><cite>Archiving the Present</cite> manual</a>."
+  }
+]
