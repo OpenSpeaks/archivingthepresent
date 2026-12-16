@@ -1689,3 +1689,13 @@
   height: 100%;
   border: 0;
 }
+
+/* Press */
+.press-preview{
+  padding: 1.5rem;
+  border: 1px solid #d8d2c6;
+  border-radius: 3px;
+  background: var(--paper);
+}
+.press-preview img{ display: block; max-width: 100%; height: auto; }
+.press-light{ background: var(--charcoal); }
