@@ -273,19 +273,6 @@
     50%      { transform: rotate(-3deg) translateY(-8px); }
   }
 
-  .dot{
-    position: absolute;
-    border-radius: 50%;
-    opacity: 0.85;
-  }
-  .dot.red   { width: 14px; height: 14px; background: var(--ink-red); }
-  .dot.blue  { width: 10px; height: 10px; background: var(--ink-blue); }
-  .dot.cream { width: 9px;  height: 9px;  background: #f3f0e7; border: 1px solid rgba(43,38,32,0.15); }
-
-  .dot-a { top: -10px; right: 14%; }
-  .dot-b { top: 6%; right: 5%; }
-  .dot-c { bottom: -6px; left: 10%; }
-
   .tagline{
     font-family: "Poppins", sans-serif;
     font-weight: 600;
@@ -734,7 +721,6 @@
   }
 
   @media (max-width: 420px){
-    .dot{ display: none; }
     .modules li{ grid-template-columns: 2rem 1fr; }
   }
 
