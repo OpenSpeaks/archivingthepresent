@@ -1,15 +1,14 @@
   :root{
-    --paper: #fdfbf7;
-    --ivory: #fdfbf7;
+    --paper: #fcfcfb;
+    --ivory: #fcfcfb;
     --charcoal: #2b2a28;
     --ink-red: #a8321f;
     --ink-blue: #12395c;
     --ink-dark: #2b2620;
     --ink-dark-soft: #4a4238;
-    --masthead-tall: 200px;
-    --masthead-short: 108px;
+    --masthead-tall: 96px;
+    --masthead-short: 48px;
     --masthead-h: var(--masthead-tall);
-    --tab-h: 44px;
     /* blues from the 1952 Jersey holiday brochure */
     --print-blue: #2754ab;
     --text-blue: #1c4494;
@@ -127,18 +126,20 @@
     z-index: 10;
     height: var(--masthead-h);
     display: flex;
-    flex-direction: column;
-    padding: 28px 5vw 0;
-    background: var(--paper);
-    transition: height 0.25s ease, background-color 0.25s ease;
+    align-items: center;
+    padding: 0 5vw;
+    background: var(--text-blue);
+    color: #fff;
+    transition: height 0.25s ease;
   }
 
-  .masthead-logo{ align-self: flex-start; }
+  .masthead-logo{ flex: none; }
 
   .masthead-logo img{
     display: block;
-    width: 320px;
+    width: 190px;
     height: auto;
+    filter: brightness(0) invert(1);
     transition: width 0.25s ease;
   }
 
@@ -147,34 +148,30 @@
     outline-offset: 4px;
   }
 
-  html.scrolled .masthead{
-    padding-top: 18px;
-    background: #f3efe7;
-  }
-
-  html.scrolled .masthead-logo img{ width: 110px; }
+  html.scrolled .masthead-logo img{ width: 100px; }
 
   /* Tab nav */
 
   .tabs{
-    height: var(--tab-h);
     min-width: 0;
-    margin: auto 0 0 -0.8rem;
+    margin-left: 1.5rem;
+    padding-left: 0.7rem;
+    border-left: 1px solid currentColor;
     display: flex;
-    align-items: stretch;
     overflow-x: auto;
   }
 
   .tabs a{
     display: flex;
     align-items: center;
+    min-height: 32px;
     padding: 0 0.8rem;
     font-family: "Poppins", sans-serif;
     font-weight: 600;
     font-size: 0.9rem;
     letter-spacing: 0.02em;
     white-space: nowrap;
-    color: var(--print-blue);
+    color: inherit;
     text-decoration: underline 2px transparent;
     text-underline-offset: 6px;
   }
@@ -188,27 +185,24 @@
     outline-offset: -5px;
   }
 
-  /* each tab has its own band colour, shown when it is the current  page
-     or the section last clicked. The home page sections use the same ones. */
-  .tabs a[href="/"],             #home          { --band: #ffe8cc; }
-  .tabs a[href="/manual/"],      #manual        { --band: #a7f3d0; }
-  .tabs a[href="/#learn"],       #learn         { --band: #fef3c7; }
-  .tabs a[href="/network/"],    #network       { --band: #e9d5ff; }
-  .tabs a[href="/#opportunities"], #opportunities { --band: #fbcfe8; }
-  .tabs a[href="/#news"],        #news          { --band: #ddd6fe; }
-  .tabs a[href="/tech/"],        #tech          { --band: #bae6fd; }
+  /* Home page section grounds */
+  #home          { --band: #ffe8cc; }
+  #manual        { --band: #a7f3d0; }
+  #learn         { --band: #fef3c7; }
+  #network       { --band: #e9d5ff; }
+  #opportunities { --band: #fbcfe8; }
+  #news          { --band: #ddd6fe; }
+  #tech          { --band: #bae6fd; }
 
   .tabs a[aria-current="page"],
   body:has(#learn:target) .tabs a[href="/#learn"],
   body:has(#opportunities:target) .tabs a[href="/#opportunities"],
   body:has(#news:target) .tabs a[href="/#news"]{
-    background: var(--band);
-    color: var(--text-blue);
+    text-decoration-color: currentColor;
   }
 
-  body:has(#learn:target, #opportunities:target, #news:target) .tabs a[aria-current="page"]{
-    background: none;
-    color: var(--print-blue);
+  body:has(#learn:target, #opportunities:target, #news:target) .tabs a[aria-current="page"]:not(:hover){
+    text-decoration-color: transparent;
   }
 
   /* Home page sections read as pages of one brochure: each on its own
@@ -655,28 +649,16 @@
 
   .menu-button{ display: none; }
 
-  /* No-script fallback: the nav scrolls sideways. */
-  @media (max-width: 480px){
-    :root{ --masthead-tall: 156px; --tab-h: 40px; }
-    .masthead{ padding-top: 22px; }
-    .masthead-logo img{ width: 200px; }
-    .tabs{ margin-left: -0.6rem; }
+  @media (max-width: 960px){
+    .masthead-logo img{ width: 160px; }
+    .tabs{ margin-left: 1rem; padding-left: 0.4rem; }
     .tabs a{ padding: 0 0.6rem; font-size: 0.8rem; letter-spacing: 0; }
   }
 
   /* Phones and narrow windows get a menu button instead */
-  @media (max-width: 680px){
-    html.js{ --masthead-tall: 120px; --masthead-short: 64px; }
-    html.js .masthead,
-    html.js.scrolled .masthead{
-      flex-direction: row;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 0;
-    }
-    html.js .masthead-logo{ align-self: center; }
-    html.js .masthead-logo img{ width: 200px; }
-    html.js.scrolled .masthead-logo img{ width: 100px; }
+  @media (max-width: 760px){
+    html.js{ --masthead-tall: 72px; }
+    html.js .masthead{ justify-content: space-between; }
 
     html.js .menu-button{
       display: flex;
@@ -689,7 +671,7 @@
       border: 0;
       border-radius: 3px;
       background: none;
-      color: var(--print-blue);
+      color: inherit;
       cursor: pointer;
     }
     .menu-button:focus-visible{ outline: 2px solid currentColor; outline-offset: -4px; }
@@ -706,11 +688,11 @@
       height: auto;
       max-height: calc(100vh - var(--masthead-h));
       margin: 0;
-      padding-bottom: 0.75rem;
+      padding: 0 0 0.75rem;
       flex-direction: column;
       overflow-y: auto;
       background: inherit;
-      border-bottom: 2px solid var(--print-blue);
+      border: 0;
     }
     html.js .menu-button[aria-expanded="true"] + .tabs{ display: flex; }
     html.js .tabs a{
