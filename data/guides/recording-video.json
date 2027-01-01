@@ -1,0 +1,24 @@
+{
+  "id": "atp-g-000003",
+  "slug": "recording-video",
+  "title": {
+    "en": "Recording video",
+    "hi": "अपनी भाषा के अभिलेख के लिए वीडियो बनाइए"
+  },
+  "authors": [
+    "Subhashish Panigrahi"
+  ],
+  "base_target": "https://archivingthepresent.cc/guides/recording-video/",
+  "variants": {
+    "hi": {
+      "target": "https://archivingthepresent.cc/guides/recording-video/hi/",
+      "formats": {
+        "png": "https://archivingthepresent.cc/assets/guides/recording-video/recording-guide_hi.png"
+      }
+    }
+  },
+  "record_status": "active",
+  "superseded_by": null,
+  "created_at": "2027-01-01",
+  "updated_at": "2027-01-01"
+}
