@@ -1,0 +1,245 @@
+1
+00:00:00,000 --> 00:00:03,094
+Hi, my name is Subhashish.
+
+2
+00:00:03,094 --> 00:00:07,065
+I will share how to create
+and edit subtitles
+
+3
+00:00:07,065 --> 00:00:10,200
+using the OpenSpeaks Subtitler.
+
+4
+00:00:10,200 --> 00:00:14,198
+Subtitler is a free website
+for subtitles.
+
+5
+00:00:14,198 --> 00:00:18,267
+Type subtitler.toolforge.org
+in your browser.
+
+6
+00:00:18,267 --> 00:00:20,749
+You don't need an account to start,
+
+7
+00:00:20,749 --> 00:00:23,226
+and your video stays
+on your computer.
+
+8
+00:00:23,226 --> 00:00:25,833
+Click here to open a video
+you recorded.
+
+9
+00:00:25,833 --> 00:00:29,642
+First choose your video,
+then its subtitles.
+
+10
+00:00:29,642 --> 00:00:33,333
+If you have no subtitles yet,
+start new ones.
+
+11
+00:00:33,333 --> 00:00:36,826
+Your video is here,
+with its sound beside it.
+
+12
+00:00:36,826 --> 00:00:39,533
+Your subtitles are in the list below.
+
+13
+00:00:39,533 --> 00:00:42,794
+Injuram Sabaro talks here
+about many books.
+
+14
+00:00:42,794 --> 00:00:45,500
+Play a little,
+and read as you listen.
+
+15
+00:00:50,933 --> 00:00:54,031
+Some subtitles have
+a small red label.
+
+16
+00:00:54,031 --> 00:00:56,700
+It asks you to check that subtitle.
+
+17
+00:00:56,700 --> 00:01:00,519
+This one is on screen
+for only 2.2 seconds.
+
+18
+00:01:00,519 --> 00:01:03,717
+People need 3 to 7 seconds
+to read it.
+
+19
+00:01:03,717 --> 00:01:07,167
+If the speaker is fast,
+you can leave it.
+
+20
+00:01:07,167 --> 00:01:10,502
+The person asking questions
+is off screen.
+
+21
+00:01:10,502 --> 00:01:13,338
+Single quotes tell viewers
+about that,
+
+22
+00:01:13,338 --> 00:01:16,100
+so add one at the start of each line.
+
+23
+00:01:16,100 --> 00:01:19,658
+The next subtitle now
+has a red label too.
+
+24
+00:01:19,658 --> 00:01:22,775
+The note beside it
+says what to change.
+
+25
+00:01:22,775 --> 00:01:26,133
+Click "Fix",
+and Subtitler adds the quote.
+
+26
+00:01:26,133 --> 00:01:29,076
+Do the same until the questions end.
+
+27
+00:01:29,076 --> 00:01:32,200
+Then close the quote
+after the last word.
+
+28
+00:01:32,200 --> 00:01:35,986
+Injuram Sabaro now speaks
+for the first time.
+
+29
+00:01:35,986 --> 00:01:39,333
+Write the name once,
+on a line of its own.
+
+30
+00:01:39,333 --> 00:01:42,333
+Subtitler counts the letters
+as you type.
+
+31
+00:01:42,333 --> 00:01:45,800
+Keep each subtitle
+to 45 letters or fewer,
+
+32
+00:01:45,800 --> 00:01:48,600
+so that people have time to read it.
+
+33
+00:01:48,600 --> 00:01:51,776
+This label says
+there are two sentences.
+
+34
+00:01:51,776 --> 00:01:54,900
+Each sentence should start
+a new subtitle.
+
+35
+00:01:54,900 --> 00:01:59,133
+Click after the full stop,
+then the scissors.
+
+36
+00:01:59,133 --> 00:02:01,933
+Now play both, and check the timing.
+
+37
+00:02:07,100 --> 00:02:12,226
+You can also join
+two short subtitles.
+
+38
+00:02:12,226 --> 00:02:17,800
+Hold Shift, click both,
+then click "Merge".
+
+39
+00:02:17,800 --> 00:02:21,095
+If a line is too long,
+click in the middle
+
+40
+00:02:21,095 --> 00:02:23,600
+and press Enter to make two lines.
+
+41
+00:02:23,600 --> 00:02:26,542
+This label is about the three dots.
+
+42
+00:02:26,542 --> 00:02:30,067
+"Fix" changes them
+into one sign for a pause.
+
+43
+00:02:30,067 --> 00:02:33,749
+Click "Export SRT"
+to save your subtitles.
+
+44
+00:02:33,749 --> 00:02:36,567
+Do this before you close the page.
+
+45
+00:02:36,567 --> 00:02:39,034
+Your browser saves it in a folder,
+
+46
+00:02:39,034 --> 00:02:41,767
+and this is usually
+the Downloads folder.
+
+47
+00:02:41,767 --> 00:02:44,784
+Move it to the same folder
+as your video,
+
+48
+00:02:44,784 --> 00:02:47,533
+so that you can find
+both of them again.
+
+49
+00:02:47,533 --> 00:02:50,714
+You don't have to finish
+on the same day.
+
+50
+00:02:50,714 --> 00:02:53,767
+Export what you have,
+and come back later.
+
+51
+00:02:53,767 --> 00:02:56,489
+Then open the video
+and this file together,
+
+52
+00:02:56,489 --> 00:02:58,600
+and carry on from where you stopped.
